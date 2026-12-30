@@ -6,8 +6,8 @@ O BetoviRemote transforma seu celular num controle remoto para o Windows: touchp
 
 ## Baixar grátis
 
-- **[App Android (APK)](https://github.com/betovistore/BetoviRemote/releases/download/v1.0.8/BetoviRemote.apk)** — para o celular
-- **[Programa PC (EXE)](https://github.com/betovistore/BetoviRemote/releases/download/v1.0.8/BetoviRemote-Setup.exe)** — para o Windows
+- **[App Android (APK)](https://github.com/betovistore/BetoviRemote/releases/download/v1.0.10/BetoviRemote.apk)** — para o celular
+- **[Programa PC (EXE)](https://github.com/betovistore/BetoviRemote/releases/download/v1.0.10/BetoviRemote-Setup.exe)** — para o Windows
 
 ## Como instalar (bem fácil)
 1. No PC, baixe o programa (EXE) no link acima, abra o arquivo e clique em Avançar até instalar.
